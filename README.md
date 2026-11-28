@@ -61,7 +61,7 @@ docker exec -it vault-server sh
 Export the required environment variables inside the container:
 
 ```bash
-export VAULT_ADDR='[https://127.0.0.1:8200](https://127.0.0.1:8200)'
+export VAULT_ADDR='https://127.0.0.1:8200'
 export VAULT_SKIP_VERIFY='true'
 
 ```
